@@ -1,0 +1,9 @@
+{
+  "created_for": "S.A.D. storyboard generation 03-30 frames 01-03; frame 04 is copied sticker",
+  "job_count": 84,
+  "size": "1024x1536",
+  "quality": "medium",
+  "output_dir": "C:\\Users\\USER\\iCloudDrive\\AI PS Ill 短影音\\山姆大叔的人物IP\\output\\imagegen\\sad_storyboards_03_30",
+  "jsonl": "C:\\Users\\USER\\iCloudDrive\\AI PS Ill 短影音\\山姆大叔的人物IP\\tmp\\imagegen\\sad_storyboard_03_30_prompts.jsonl",
+  "move_after_generation": "Move output/imagegen/sad_storyboards_03_30/NN_FF.png to 貼圖影片/NN/FF.png for NN=03..30, FF=01..03."
+}

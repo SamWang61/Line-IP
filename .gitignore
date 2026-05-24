@@ -1,0 +1,15 @@
+# Local runtime and generated bulk assets
+tmp/
+*.log
+
+# Large export packages should stay outside the repo unless intentionally released.
+*.zip
+*.mp4
+*.mov
+*.psd
+*.ai
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
