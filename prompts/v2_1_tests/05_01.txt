@@ -1,0 +1,16 @@
+Create a vertical 9:16 cinematic 3D clay storyboard frame for S.A.D. / Sailor At Desk.
+
+Use input image 1 to lock S.A.D.'s full-body identity and outfit. Use input image 2 to lock his original LINE sticker face, pose language, emotion, and compact silhouette.
+
+Identity lock: same chubby middle-aged Taiwanese office-worker sailor character; short, stocky, compact chibi body; large head; messy black hair; thick eyebrows; dense black beard and moustache; small tired eyes; rounded pink nose; cream sailor top, blue collar/neckerchief, navy pleated skirt, green clogs, striped socks, digital watch, rainbow pin.
+
+V2.1 correction: make him 10-15 percent shorter and more compact than V2. Keep him grumpy, tired, less handsome, less smooth, less tall, less heroic, less broad-shouldered. Preserve the sticker-like face silhouette while keeping premium cinematic clay lighting.
+
+Scene: close-up of a smartphone lying on a messy office desk.
+Action/composition: the phone screen shows a simple chat notification: "Manager: Weekend Overtime!" Keep text large, clean, and readable. Office props surround the phone without cluttering the frame.
+Emotion cue: sudden dread from an unwanted overtime message.
+Product placement: optional small blue-and-white medicine box or capsule on the desk, secondary to the phone.
+
+Style: premium cinematic 3D clay render, warm office lighting mixed with phone-screen glow, shallow depth of field, detailed soft clay texture, no extra subtitles, no watermark, no frame border.
+
+Avoid: unreadable fake UI, too much screen text, unrelated logos, distorted phone, creepy realism, flat 2D sticker style.

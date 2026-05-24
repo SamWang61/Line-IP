@@ -1,0 +1,16 @@
+Create a vertical 9:16 cinematic 3D clay storyboard frame for S.A.D. / Sailor At Desk.
+
+Use input image 1 to lock S.A.D.'s full-body identity and outfit. Use input image 2 to lock his original LINE sticker face, pose language, emotion, and compact silhouette.
+
+Identity lock: same chubby middle-aged Taiwanese office-worker sailor character; short, stocky, compact chibi body; large head; messy black hair; thick eyebrows; dense black beard and moustache; small tired eyes; rounded pink nose; cream sailor top, blue collar/neckerchief, navy pleated skirt, green clogs, striped socks, digital watch, rainbow pin.
+
+V2.1 correction: make him 10-15 percent shorter and more compact than V2. Keep him grumpy, tired, less handsome, less smooth, less tall, less heroic, less broad-shouldered. Preserve the sticker-like face silhouette while keeping premium cinematic clay lighting.
+
+Scene: a long modern office hallway, tense office-comedy atmosphere, a bald manager in the distance walking aggressively toward the camera.
+Action/composition: POV-style shot from S.A.D.'s perspective. Show the approaching manager clearly; S.A.D. can be implied by low camera height, visible green clogs or hands near the bottom edge if composition allows. Keep the scene cinematic but do not lose the S.A.D. identity cues.
+Emotion cue: panic, avoidance, trapped-at-work dread.
+Product placement: none unless naturally visible in the environment.
+
+Style: premium cinematic 3D clay render, warm office lighting with dramatic hallway depth, shallow depth of field, detailed soft clay texture, no subtitles, no watermark, no frame border.
+
+Avoid: different outfit, different hairstyle, different beard, slim/tall/heroic body, youthful handsome face, unrelated logos, fake subtitles, distorted hands, creepy realism, flat 2D sticker style.

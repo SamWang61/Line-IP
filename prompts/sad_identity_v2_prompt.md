@@ -1,46 +1,51 @@
-# S.A.D. Identity Lock Prompt Notes
+# S.A.D. V2.1 Short Identity Prompt
 
-Use this prompt guidance when creating V2.1 storyboard frames from existing S.A.D. references.
+Use this shorter template for V2.1 tests. The goal is to reduce repeated text while still locking S.A.D.'s identity through the two input images.
 
-## Identity Lock
+## Input Images
 
-Use input image 1 as the full-body 3D character reference for proportions, clothing, palette, and clay finish. Use input image 2 as the LINE sticker or final-frame reference for face, pose, emotion, silhouette, and original IP identity.
+- **Input image 1:** primary 3D S.A.D. identity reference for body, outfit, palette, and clay finish.
+- **Input image 2:** LINE sticker/final-frame reference for face, emotion, pose, and original silhouette.
 
-The character must look like S.A.D., not a newly invented bearded Pixar-style office worker.
+Do not describe every clothing detail in every prompt if the two references are attached. Keep only the essential lock rules below.
 
-## Base Character
+## Reusable V2.1 Template
 
-Chubby middle-aged Taiwanese office worker man, short stocky chibi body, large head, short messy black hair, thick black eyebrows, dense black stubble beard and moustache, small tired eyes, rounded pink nose, cream/off-white sailor uniform top with blue sailor collar and blue neckerchief, rainbow ribbon pin on left chest, dark navy blue pleated skirt, white socks with blue stripes, green Crocs-style clogs, black digital watch on left wrist.
+```text
+Create a vertical 9:16 cinematic 3D clay storyboard frame for S.A.D. / Sailor At Desk.
 
-## Style
+Use input image 1 to lock S.A.D.'s full-body identity and outfit. Use input image 2 to lock his original LINE sticker face, pose language, emotion, and compact silhouette.
 
-Premium cinematic 3D clay render with detailed soft clay texture, warm office lighting, shallow depth of field, and vertical 9:16 composition.
+Identity lock: same chubby middle-aged Taiwanese office-worker sailor character; short, stocky, compact chibi body; large head; messy black hair; thick eyebrows; dense black beard and moustache; small tired eyes; rounded pink nose; cream sailor top, blue collar/neckerchief, navy pleated skirt, green clogs, striped socks, digital watch, rainbow pin.
 
-## V2.1 Corrections
+V2.1 correction: make him 10-15 percent shorter and more compact than V2. Keep him grumpy, tired, less handsome, less smooth, less tall, less heroic, less broad-shouldered. Preserve the sticker-like face silhouette while keeping premium cinematic clay lighting.
 
-Compared with V2, make S.A.D. more compact and more sticker-faithful:
+Scene: {SCENE}
+Action/composition: {ACTION}
+Emotion cue: {EMOTION}
+Product placement: {PRODUCT_PLACEMENT}
 
-- Body 10-15 percent shorter and stockier.
-- Less handsome.
-- Less smooth.
-- Less heroic.
-- Less broad-shouldered.
-- Smaller tired eyes.
-- Rougher, denser beard texture.
-- More rounded nose.
-- More grumpy office-worker soul.
+Style: premium cinematic 3D clay render, warm office-comedy lighting, shallow depth of field, detailed soft clay texture, no subtitles, no watermark, no frame border.
 
-## Avoid
+Avoid: different outfit, different hairstyle, different beard, slim/tall/heroic body, youthful handsome face, unrelated logos, fake subtitles, distorted hands, creepy realism, flat 2D sticker style.
+```
 
-Avoid changing the outfit, hairstyle, beard, body shape, shoes, watch, or rainbow pin. Avoid generic Pixar adult proportions, slim body, tall legs, broad shoulders, youthful face, unrelated logos, fake subtitles, watermarks, or creepy realism.
+## When To Add More Detail
 
-## Quality Check After Generation
+Add extra words only when the shot requires it:
 
-Before accepting a frame, verify:
+- UI/screen frames: specify the exact readable text and keep it simple.
+- Prop-heavy frames: specify where the medicine box or capsule should appear.
+- POV frames: state whether S.A.D. should be visible or only implied.
+- Emotion-driven frames: describe body language instead of adding more identity text.
 
-- Same person as the LINE sticker.
-- Same outfit and color palette.
-- Same compact chibi silhouette.
-- Emotion matches the short.
-- Medicine-box/capsule placement is intentional.
-- No distracting fake text or malformed hands.
+## V2.1 Test Set
+
+Recommended first test prompts:
+
+- `06_01`: difficult POV continuity frame.
+- `05_01`: phone/UI and notification frame.
+- `08_02`: seated/slumped full-body identity frame.
+- `10_02`: standing/front-facing expression and capsule frame.
+
+Do not scale to clips 11-30 until these four are reviewed.
